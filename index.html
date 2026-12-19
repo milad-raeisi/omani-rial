@@ -1,0 +1,482 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Omani Rial Sign — free font for the new OMR symbol (U+20C4)</title>
+<meta name="description" content="A tiny free font for the new Omani Rial currency symbol (U+20C4). Download it, or drop it into your website or app in two lines.">
+<meta property="og:title" content="Omani Rial Sign — U+20C4">
+<meta property="og:description" content="A 1.5 KB font for the new Omani Rial symbol. Download and usage guide for web, Flutter, Android and iOS.">
+<meta name="theme-color" content="#c8102e">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='-107 -500 2000 2000'%3E%3Crect x='-107' y='-500' width='2000' height='2000' rx='420' fill='%23c8102e'/%3E%3Cpath fill='%23fff' transform='matrix(1 0 0 -1 0 1000)' d='M262 470H626C625 589 653 699 712 802C742 854 773 893 804 918C838 945 876 958 917 958C958 958 1005 944 1060 916C1076 907 1101 890 1135 865C1173 837 1194 818 1199 808C1202 801 1199 779 1190 742C1185 720 1174 683 1159 630C1140 565 1130 526 1129 514C1092 553 1058 586 1025 613C978 650 934 676 893 689C842 706 797 703 756 681C723 664 705 642 702 615C700 593 708 568 727 539C739 520 758 497 783 470H1762L1668 301L971 306C970 302 970 300 971 299C971 298 972 297 974 297C975 296 976 296 977 295C986 288 1008 278 1042 265C1073 253 1106 242 1139 233C1172 224 1194 219 1205 219L1620 214L1525 42H24L119 214H774L685 301H167L262 470Z'/%3E%3C/svg%3E">
+<style>
+  /* The same @font-face this page teaches: it only ever applies to U+20C4. */
+  @font-face {
+    font-family: "Omani Rial";
+    src: url("omani-rial/omani-rial.ttf");
+    unicode-range: U+20C4;
+    size-adjust: 76%;
+    font-display: swap;
+  }
+
+  :root {
+    --bg: #faf8f4;
+    --surface: #ffffff;
+    --ink: #1b1715;
+    --muted: #6f6861;
+    --line: #e7e1d8;
+    --accent: #c8102e;
+    --accent-ink: #ffffff;
+    --green: #0b7a43;
+    --code-bg: #17130f;
+    --code-ink: #efe9df;
+    --code-dim: #9b9184;
+    --sans: "Omani Rial", ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, "Helvetica Neue", Arial, sans-serif;
+    --serif: "Omani Rial", "Iowan Old Style", "Palatino Linotype", Palatino, Georgia, serif;
+    --mono: "Omani Rial", ui-monospace, "SF Mono", SFMono-Regular, Menlo, Consolas, "Liberation Mono", monospace;
+    --radius: 16px;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #12100e;
+      --surface: #1b1815;
+      --ink: #f3eee6;
+      --muted: #a39a8f;
+      --line: #2e2924;
+      --accent: #f0445e;
+      --accent-ink: #1a0508;
+      --green: #4cc38a;
+      --code-bg: #0b0a08;
+    }
+  }
+
+  * { box-sizing: border-box; }
+  html { -webkit-text-size-adjust: 100%; scroll-behavior: smooth; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--ink);
+    font: 17px/1.6 var(--sans);
+    -webkit-font-smoothing: antialiased;
+  }
+  a { color: inherit; text-underline-offset: 3px; text-decoration-color: var(--line); }
+  a:hover { text-decoration-color: currentColor; }
+  .wrap { max-width: 1040px; margin: 0 auto; padding: 0 24px; }
+
+  /* ---------- header ---------- */
+  header.top {
+    display: flex; align-items: center; justify-content: space-between;
+    padding: 22px 0;
+  }
+  .brand { display: flex; align-items: center; gap: 10px; font-weight: 650; letter-spacing: -0.01em; text-decoration: none; }
+  .brand i {
+    display: grid; place-items: center; width: 34px; height: 34px; border-radius: 10px;
+    background: var(--accent); color: var(--accent-ink); font-style: normal; font-size: 17px; line-height: 1;
+  }
+  .top nav { display: flex; gap: 22px; font-size: 15px; color: var(--muted); }
+  .top nav a { text-decoration: none; }
+  .top nav a:hover { color: var(--ink); }
+
+  /* ---------- hero ---------- */
+  .hero {
+    display: grid; grid-template-columns: 1.1fr 0.9fr; gap: 48px; align-items: center;
+    padding: 40px 0 72px;
+  }
+  .eyebrow {
+    display: inline-flex; align-items: center; gap: 8px;
+    font: 500 13px/1 var(--mono); letter-spacing: 0.04em; text-transform: uppercase;
+    color: var(--muted); border: 1px solid var(--line); border-radius: 999px; padding: 8px 12px;
+  }
+  .eyebrow b { width: 7px; height: 7px; border-radius: 50%; background: var(--green); }
+  h1 {
+    font-size: clamp(40px, 6.4vw, 68px); line-height: 1.02; letter-spacing: -0.035em;
+    font-weight: 700; margin: 22px 0 18px; text-wrap: balance;
+  }
+  h1 em { font-style: normal; color: var(--accent); }
+  .lede { font-size: 19px; color: var(--muted); max-width: 34em; margin: 0 0 30px; text-wrap: pretty; }
+  .actions { display: flex; flex-wrap: wrap; gap: 12px; }
+  .btn {
+    display: inline-flex; align-items: center; gap: 9px;
+    font: 600 16px/1 var(--sans); padding: 15px 20px; border-radius: 12px;
+    border: 1px solid var(--line); background: var(--surface); color: var(--ink);
+    cursor: pointer; text-decoration: none; transition: transform .12s ease, border-color .12s ease;
+  }
+  .btn:hover { border-color: var(--ink); }
+  .btn:active { transform: translateY(1px); }
+  .btn.primary { background: var(--accent); border-color: var(--accent); color: var(--accent-ink); }
+  .btn.primary:hover { filter: brightness(1.07); }
+  .btn small { font-weight: 500; opacity: .75; font-size: 13px; }
+  .btn svg { width: 17px; height: 17px; flex: none; }
+
+  .specimen {
+    position: relative; aspect-ratio: 1 / 0.86; border-radius: 28px;
+    background:
+      radial-gradient(circle at 1px 1px, var(--line) 1px, transparent 1.5px) 0 0 / 22px 22px,
+      var(--surface);
+    border: 1px solid var(--line);
+    display: grid; place-items: center; overflow: hidden;
+  }
+  .specimen .glyph { width: 70%; fill: var(--ink); }
+  .specimen::before, .specimen::after {
+    content: ""; position: absolute; left: 0; right: 0; height: 4px;
+  }
+  .specimen::before { top: 0; background: linear-gradient(90deg, var(--accent) 0 34%, transparent 34%); }
+  .specimen::after { bottom: 0; background: linear-gradient(90deg, transparent 66%, var(--green) 66%); }
+  .specimen span {
+    position: absolute; left: 18px; bottom: 16px;
+    font: 500 12px/1 var(--mono); letter-spacing: .05em; color: var(--muted);
+  }
+  .specimen span + span { left: auto; right: 18px; }
+
+  /* ---------- sections ---------- */
+  section { padding: 56px 0; border-top: 1px solid var(--line); }
+  .kicker { font: 500 13px/1 var(--mono); letter-spacing: .06em; text-transform: uppercase; color: var(--accent); margin: 0 0 12px; }
+  h2 { font-size: clamp(26px, 3.4vw, 34px); line-height: 1.15; letter-spacing: -0.025em; margin: 0 0 10px; }
+  .sub { color: var(--muted); max-width: 44em; margin: 0 0 28px; }
+  code.i {
+    font: 0.88em var(--mono); background: color-mix(in srgb, var(--ink) 7%, transparent);
+    padding: 2px 6px; border-radius: 6px; white-space: nowrap;
+  }
+
+  /* ---------- reference chips ---------- */
+  .refs { display: grid; grid-template-columns: repeat(4, 1fr); gap: 12px; }
+  .ref {
+    text-align: left; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius);
+    padding: 16px 18px; cursor: pointer; color: inherit; font: inherit; transition: border-color .12s ease;
+  }
+  .ref:hover { border-color: var(--ink); }
+  .ref span { display: block; font-size: 13px; color: var(--muted); margin-bottom: 6px; }
+  .ref strong { font: 600 19px/1.2 var(--mono); letter-spacing: -0.01em; }
+
+  /* ---------- playground ---------- */
+  .play { display: grid; grid-template-columns: 300px 1fr; gap: 20px; align-items: stretch; }
+  .panel { background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 22px; }
+  .panel label { display: block; font-size: 13px; color: var(--muted); margin-bottom: 8px; }
+  .panel input[type=number] {
+    width: 100%; font: 600 22px/1 var(--mono); padding: 14px; border-radius: 10px;
+    border: 1px solid var(--line); background: var(--bg); color: var(--ink);
+  }
+  .panel input:focus-visible, .btn:focus-visible, .ref:focus-visible, .tab:focus-visible, .copy:focus-visible {
+    outline: 2px solid var(--accent); outline-offset: 2px;
+  }
+  .panel p { font-size: 14px; color: var(--muted); margin: 16px 0 0; }
+  .rows { display: grid; padding: 6px 22px; }
+  .row { display: flex; align-items: baseline; justify-content: space-between; gap: 16px; padding: 16px 0; }
+  .row + .row { border-top: 1px solid var(--line); }
+  .row span { font: 500 12px/1 var(--mono); letter-spacing: .05em; text-transform: uppercase; color: var(--muted); }
+  .row output { font-size: clamp(26px, 4.6vw, 44px); line-height: 1.1; letter-spacing: -0.02em; font-variant-numeric: tabular-nums; overflow-wrap: anywhere; text-align: right; }
+  .row .sans { font-family: var(--sans); font-weight: 700; }
+  .row .serif { font-family: var(--serif); font-weight: 400; }
+  .row .mono { font-family: var(--mono); font-weight: 500; }
+
+  /* ---------- steps + code ---------- */
+  .steps { display: grid; gap: 14px; counter-reset: step; margin: 0 0 30px; padding: 0; list-style: none; grid-template-columns: repeat(3, 1fr); }
+  .steps li { counter-increment: step; background: var(--surface); border: 1px solid var(--line); border-radius: var(--radius); padding: 20px; font-size: 15.5px; color: var(--muted); }
+  .steps li::before {
+    content: counter(step); display: grid; place-items: center; width: 28px; height: 28px; border-radius: 50%;
+    background: var(--ink); color: var(--bg); font: 600 13px/1 var(--mono); margin-bottom: 14px;
+  }
+  .steps b { display: block; color: var(--ink); font-size: 17px; margin-bottom: 4px; }
+
+  .tabs { display: flex; gap: 4px; overflow-x: auto; padding-bottom: 2px; }
+  .tab {
+    font: 600 14.5px/1 var(--sans); padding: 12px 16px; border-radius: 10px 10px 0 0; border: 0;
+    background: transparent; color: var(--muted); cursor: pointer; white-space: nowrap;
+  }
+  .tab[aria-selected=true] { background: var(--code-bg); color: var(--code-ink); }
+  .pane { background: var(--code-bg); color: var(--code-ink); border-radius: 0 var(--radius) var(--radius) var(--radius); padding: 8px 0 4px; }
+  .pane[hidden] { display: none; }
+  .block { position: relative; padding: 14px 22px 16px; }
+  .block + .block { border-top: 1px solid #ffffff14; }
+  .block h3 { font: 500 12.5px/1.4 var(--mono); letter-spacing: .04em; color: var(--code-dim); margin: 0 0 10px; padding-right: 70px; }
+  pre { margin: 0; overflow-x: auto; font: 14px/1.65 var(--mono); tab-size: 2; }
+  pre code { font: inherit; }
+  pre .c { color: var(--code-dim); }
+  pre .k { color: #ff8fa1; }
+  pre .s { color: #9fdcb5; }
+  .copy {
+    position: absolute; top: 10px; right: 14px; font: 500 12px/1 var(--mono);
+    padding: 7px 10px; border-radius: 7px; border: 1px solid #ffffff26; background: transparent; color: var(--code-ink); cursor: pointer;
+  }
+  .copy:hover { background: #ffffff14; }
+
+  .notes { display: grid; grid-template-columns: repeat(3, 1fr); gap: 14px; margin-top: 22px; }
+  .note { font-size: 15px; color: var(--muted); padding: 4px 0 0 16px; border-left: 2px solid var(--line); }
+  .note b { display: block; color: var(--ink); margin-bottom: 2px; }
+
+  footer { border-top: 1px solid var(--line); padding: 32px 0 56px; font-size: 14px; color: var(--muted); }
+  footer p { margin: 0 0 8px; max-width: 60em; }
+
+  #toast {
+    position: fixed; left: 50%; bottom: 28px; transform: translate(-50%, 20px); opacity: 0; pointer-events: none;
+    background: var(--ink); color: var(--bg); font: 500 14px/1 var(--sans); padding: 12px 16px; border-radius: 10px;
+    transition: opacity .18s ease, transform .18s ease; z-index: 10;
+  }
+  #toast.on { opacity: 1; transform: translate(-50%, 0); }
+
+  @media (max-width: 860px) {
+    .hero { grid-template-columns: 1fr; gap: 32px; padding: 16px 0 52px; }
+    .specimen { order: -1; aspect-ratio: 1 / 0.6; }
+    .specimen .glyph { width: 52%; }
+    .refs { grid-template-columns: repeat(2, 1fr); }
+    .play, .steps, .notes { grid-template-columns: 1fr; }
+    .top nav a:not(.keep) { display: none; }
+  }
+  @media (prefers-reduced-motion: reduce) { * { transition: none !important; scroll-behavior: auto !important; } }
+</style>
+</head>
+<body>
+<div class="wrap">
+
+  <header class="top">
+    <a class="brand" href="#"><i aria-hidden="true">&#x20C4;</i> Omani Rial Sign</a>
+    <nav>
+      <a href="#try">Try it</a>
+      <a href="#use">Use it</a>
+      <a class="keep" href="https://github.com/milad-raeisi/omani-rial">GitHub</a>
+    </nav>
+  </header>
+
+  <main>
+    <div class="hero">
+      <div>
+        <span class="eyebrow"><b></b> Unicode 18.0 &middot; U+20C4</span>
+        <h1>The new <em>Omani Rial</em> sign, ready to use today.</h1>
+        <p class="lede">The Central Bank of Oman introduced an official symbol for the rial in November 2025. Most devices can't display it yet &mdash; this 1.5&nbsp;KB font fixes that for your website or app.</p>
+        <div class="actions">
+          <a class="btn primary" href="omani-rial/omani-rial.ttf" download="omani-rial.ttf">
+            <svg viewBox="0 0 20 20" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M10 3v10m0 0l-4-4m4 4l4-4M4 17h12"/></svg>
+            Download font <small>TTF &middot; 1.5 KB</small>
+          </a>
+          <button class="btn" type="button" data-copy="&#x20C4;" data-msg="Symbol copied">Copy symbol</button>
+          <button class="btn" type="button" id="copy-svg">Copy SVG</button>
+        </div>
+      </div>
+
+      <div class="specimen">
+        <svg class="glyph" id="glyph" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1786 1000" role="img" aria-label="Omani Rial sign"><path transform="matrix(1 0 0 -1 0 1000)" d="M262 470H626C625 589 653 699 712 802C742 854 773 893 804 918C838 945 876 958 917 958C958 958 1005 944 1060 916C1076 907 1101 890 1135 865C1173 837 1194 818 1199 808C1202 801 1199 779 1190 742C1185 720 1174 683 1159 630C1140 565 1130 526 1129 514C1092 553 1058 586 1025 613C978 650 934 676 893 689C842 706 797 703 756 681C723 664 705 642 702 615C700 593 708 568 727 539C739 520 758 497 783 470H1762L1668 301L971 306C970 302 970 300 971 299C971 298 972 297 974 297C975 296 976 296 977 295C986 288 1008 278 1042 265C1073 253 1106 242 1139 233C1172 224 1194 219 1205 219L1620 214L1525 42H24L119 214H774L685 301H167L262 470Z"/></svg>
+        <span>OMANI RIAL SIGN</span><span>U+20C4</span>
+      </div>
+    </div>
+
+    <section aria-labelledby="ref-h">
+      <p class="kicker">Reference</p>
+      <h2 id="ref-h">One character, four ways to write it</h2>
+      <p class="sub">Click any value to copy it.</p>
+      <div class="refs">
+        <button class="ref" type="button" data-copy="U+20C4"><span>Unicode</span><strong>U+20C4</strong></button>
+        <button class="ref" type="button" data-copy="&amp;#x20C4;"><span>HTML</span><strong>&amp;#x20C4;</strong></button>
+        <button class="ref" type="button" data-copy="\20C4"><span>CSS content</span><strong>\20C4</strong></button>
+        <button class="ref" type="button" data-copy="\u20C4"><span>JS &middot; Dart &middot; Kotlin</span><strong>\u20C4</strong></button>
+      </div>
+    </section>
+
+    <section id="try" aria-labelledby="try-h">
+      <p class="kicker">Try it</p>
+      <h2 id="try-h">Sits next to any typeface</h2>
+      <p class="sub">The font contains only the rial sign, so your own typeface keeps drawing everything else.</p>
+      <div class="play">
+        <div class="panel">
+          <label for="amount">Amount in rials</label>
+          <input id="amount" type="number" inputmode="decimal" min="0" step="0.001" value="12.5">
+          <p>One rial is 1,000 baisa, so amounts are written with three decimals.</p>
+        </div>
+        <div class="panel rows">
+          <div class="row"><span>Sans</span><output class="sans" for="amount"></output></div>
+          <div class="row"><span>Serif</span><output class="serif" for="amount"></output></div>
+          <div class="row"><span>Mono</span><output class="mono" for="amount"></output></div>
+        </div>
+      </div>
+    </section>
+
+    <section id="use" aria-labelledby="use-h">
+      <p class="kicker">Use it</p>
+      <h2 id="use-h">Add it to your project</h2>
+      <p class="sub">The idea is the same on every platform: register the font, then let it handle just this one character.</p>
+
+      <ol class="steps">
+        <li><b>Get the font</b> <a href="omani-rial/omani-rial.ttf" download="omani-rial.ttf">Download omani-rial.ttf</a>, or link to the hosted copy as shown below.</li>
+        <li><b>Register it</b> Declare it once, scoped to <code class="i">U+20C4</code>, ahead of your normal font.</li>
+        <li><b>Write the character</b> Type <code class="i">&amp;#x20C4;</code> or <code class="i">\u20C4</code> wherever a price appears.</li>
+      </ol>
+
+      <div class="tabs" role="tablist" aria-label="Platform">
+        <button class="tab" role="tab" aria-selected="true" aria-controls="p-web" id="t-web">Web</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-flutter" id="t-flutter" tabindex="-1">Flutter</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-android" id="t-android" tabindex="-1">Android</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-ios" id="t-ios" tabindex="-1">iOS</button>
+        <button class="tab" role="tab" aria-selected="false" aria-controls="p-desktop" id="t-desktop" tabindex="-1">Desktop</button>
+      </div>
+
+      <div class="pane" role="tabpanel" id="p-web" aria-labelledby="t-web">
+        <div class="block">
+          <h3>CSS &mdash; register the font and put it first in your font stack</h3>
+          <button class="copy" type="button">Copy</button>
+<pre><code><span class="k">@font-face</span> {
+  font-family: <span class="s">"Omani Rial"</span>;
+  src: url(<span class="s">"https://milad-raeisi.github.io/omani-rial/omani-rial/omani-rial.ttf"</span>);
+  unicode-range: U+20C4;   <span class="c">/* only ever used for the rial sign */</span>
+  size-adjust: 76%;        <span class="c">/* matches the height of your digits */</span>
+  font-display: swap;
+}
+
+body {
+  font-family: <span class="s">"Omani Rial"</span>, system-ui, sans-serif;
+}</code></pre>
+        </div>
+        <div class="block">
+          <h3>HTML</h3>
+          <button class="copy" type="button">Copy</button>
+<pre><code>&lt;p&gt;Total: &amp;#x20C4; 12.500&lt;/p&gt;</code></pre>
+        </div>
+        <div class="block">
+          <h3>JavaScript &mdash; format an amount</h3>
+          <button class="copy" type="button">Copy</button>
+<pre><code><span class="k">const</span> omr = (n) =&gt;
+  <span class="s">"\u20C4\u00A0"</span> + n.toLocaleString(<span class="s">"en"</span>, { minimumFractionDigits: 3 });
+
+omr(12.5);  <span class="c">// "&#x20C4; 12.500"</span></code></pre>
+        </div>
+      </div>
+
+      <div class="pane" role="tabpanel" id="p-flutter" aria-labelledby="t-flutter" hidden>
+        <div class="block">
+          <h3>pubspec.yaml &mdash; after copying the file to assets/fonts/</h3>
+          <button class="copy" type="button">Copy</button>
+<pre><code>flutter:
+  fonts:
+    - family: OmaniRial
+      fonts:
+        - asset: assets/fonts/omani-rial.ttf</code></pre>
+        </div>
+        <div class="block">
+          <h3>Dart &mdash; as a fallback, it only draws the rial sign</h3>
+          <button class="copy" type="button">Copy</button>
+<pre><code>Text(
+  <span class="s">'\u20C4 12.500'</span>,
+  style: TextStyle(fontFamilyFallback: [<span class="s">'OmaniRial'</span>]),
+)</code></pre>
+        </div>
+      </div>
+
+      <div class="pane" role="tabpanel" id="p-android" aria-labelledby="t-android" hidden>
+        <div class="block">
+          <h3>Copy the file to res/font/omani_rial.ttf (lowercase, underscore)</h3>
+          <button class="copy" type="button">Copy</button>
+<pre><code><span class="c">// Jetpack Compose</span>
+<span class="k">val</span> OmaniRial = FontFamily(Font(R.font.omani_rial))
+
+Text(buildAnnotatedString {
+    withStyle(SpanStyle(fontFamily = OmaniRial)) { append(<span class="s">"\u20C4"</span>) }
+    append(<span class="s">" 12.500"</span>)
+})</code></pre>
+        </div>
+      </div>
+
+      <div class="pane" role="tabpanel" id="p-ios" aria-labelledby="t-ios" hidden>
+        <div class="block">
+          <h3>Info.plist &mdash; after adding omani-rial.ttf to your app target</h3>
+          <button class="copy" type="button">Copy</button>
+<pre><code>&lt;key&gt;UIAppFonts&lt;/key&gt;
+&lt;array&gt;
+  &lt;string&gt;omani-rial.ttf&lt;/string&gt;
+&lt;/array&gt;</code></pre>
+        </div>
+        <div class="block">
+          <h3>SwiftUI</h3>
+          <button class="copy" type="button">Copy</button>
+<pre><code>Text(<span class="s">"\u{20C4}"</span>).font(.custom(<span class="s">"omani-rial"</span>, size: 17))
+  + Text(<span class="s">" 12.500"</span>)</code></pre>
+        </div>
+      </div>
+
+      <div class="pane" role="tabpanel" id="p-desktop" aria-labelledby="t-desktop" hidden>
+        <div class="block">
+          <h3>Word, Excel, Figma, Photoshop&hellip;</h3>
+<pre><code>1. Download omani-rial.ttf and double-click it, then choose Install.
+2. Copy the symbol with the button at the top of this page.
+3. Paste it into your document, select it, and set its font to "omani-rial".</code></pre>
+        </div>
+      </div>
+
+      <div class="notes">
+        <div class="note"><b>Why a font is still needed</b>U+20C4 was added in Unicode 18.0. Until operating systems ship fonts that include it, the character shows as an empty box without help.</div>
+        <div class="note"><b>Future-proof</b>You are using the real code point, so the text stays correct when system fonts catch up &mdash; and you can then remove this font.</div>
+        <div class="note"><b>No font at all?</b>Use <i>Copy SVG</i> above for logos, icons and print artwork. It inherits the surrounding text colour.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>The Omani Rial sign was designed and published by the <a href="https://cbo.gov.om/news/700">Central Bank of Oman</a>; follow its guidelines for spacing and placement. This is an independent community project and is not affiliated with the bank.</p>
+    <p>Background: <a href="https://en.wikipedia.org/wiki/Omani_rial_sign">Omani rial sign</a> &middot; <a href="https://blog.unicode.org/2026/02/from-central-bank-to-code-point-roadmap.html">Unicode announcement</a> &middot; Source on <a href="https://github.com/milad-raeisi/omani-rial">GitHub</a></p>
+  </footer>
+</div>
+
+<div id="toast" role="status" aria-live="polite"></div>
+
+<script>
+(() => {
+  const toast = document.getElementById('toast');
+  let timer;
+  const say = (msg) => {
+    toast.textContent = msg;
+    toast.classList.add('on');
+    clearTimeout(timer);
+    timer = setTimeout(() => toast.classList.remove('on'), 1600);
+  };
+  const copy = async (text, msg = 'Copied') => {
+    try {
+      await navigator.clipboard.writeText(text);
+    } catch {
+      const t = Object.assign(document.createElement('textarea'), { value: text });
+      document.body.append(t); t.select(); document.execCommand('copy'); t.remove();
+    }
+    say(msg);
+  };
+
+  document.querySelectorAll('[data-copy]').forEach((el) =>
+    el.addEventListener('click', () => copy(el.dataset.copy, el.dataset.msg || `Copied ${el.dataset.copy}`)));
+
+  document.querySelectorAll('.copy').forEach((el) =>
+    el.addEventListener('click', () => copy(el.parentElement.querySelector('pre').textContent, 'Code copied')));
+
+  document.getElementById('copy-svg').addEventListener('click', () => {
+    const svg = document.getElementById('glyph').cloneNode(true);
+    ['class', 'id', 'role', 'aria-label'].forEach((a) => svg.removeAttribute(a));
+    svg.setAttribute('fill', 'currentColor');
+    copy(svg.outerHTML, 'SVG copied');
+  });
+
+  // Live preview
+  const amount = document.getElementById('amount');
+  const outs = document.querySelectorAll('.row output');
+  const render = () => {
+    const n = Math.max(0, Number(amount.value) || 0);
+    const text = '\u20C4\u00A0' + n.toLocaleString('en', { minimumFractionDigits: 3, maximumFractionDigits: 3 });
+    outs.forEach((o) => { o.textContent = text; });
+  };
+  amount.addEventListener('input', render);
+  render();
+
+  // Tabs
+  const tabs = [...document.querySelectorAll('.tab')];
+  const select = (tab) => tabs.forEach((t) => {
+    const on = t === tab;
+    t.setAttribute('aria-selected', on);
+    t.tabIndex = on ? 0 : -1;
+    document.getElementById(t.getAttribute('aria-controls')).hidden = !on;
+  });
+  tabs.forEach((t, i) => {
+    t.addEventListener('click', () => select(t));
+    t.addEventListener('keydown', (e) => {
+      const d = e.key === 'ArrowRight' ? 1 : e.key === 'ArrowLeft' ? -1 : 0;
+      if (!d) return;
+      const next = tabs[(i + d + tabs.length) % tabs.length];
+      select(next); next.focus();
+    });
+  });
+})();
+</script>
+</body>
+</html>
